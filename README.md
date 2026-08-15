@@ -1,60 +1,62 @@
-# Hola, soy Jhon Edinson Morales
-
+# Hola, soy Jhon Edinson Morales 👋
+ 
 ## Perfil Laboral
-
-Soy un desarrollador backend especializado en Python, con experiencia destacada en la creación de servicios APIRest mediante Flask. Mi enfoque se centra en despliegues eficientes en la nube a través de Azure DevOps y en la administración experta de SQL Server. Además, poseo habilidades básicas en Docker y YAML para implementaciones esenciales. Mi conocimiento fundamental en desarrollo frontend facilita la colaboración efectiva con equipos multidisciplinarios. Mi pasión radica en la adopción de nuevas tecnologías y la resolución de desafíos en el desarrollo de software, siempre comprometido con la excelencia técnica en proyectos.
-
+ 
+Soy desarrollador backend especializado en Python, con experiencia sólida en la creación de servicios API REST con Flask y Django. Trabajo con procesamiento y análisis de datos usando Pandas, integración con Azure Synapse Analytics y Azure Cognitive Services, y automatización de procesos mediante Azure Functions (Timer, Queue). Mi día a día también incluye despliegue continuo en Azure DevOps, contenerización con Docker y Kubernetes, y automatización de pipelines con GitHub Actions. Complemento el trabajo backend con desarrollo frontend en JavaScript y con aplicaciones de escritorio para web scraping y RPA. Me apasiona adoptar nuevas tecnologías y resolver desafíos técnicos, siempre orientado a aportar soluciones eficientes y bien estructuradas.
+ 
 ## Experiencia
-
-- Desarrollo de servicios APIRest utilizando Python y el framework Flask.
-- Corrección de bugs y errores para garantizar la calidad y estabilidad del sistema.
-- Despliegue exitoso de aplicaciones en servidores Azure DevOps, implementando prácticas de integración y entrega continua.
-- Manejo efectivo de SQL Server para garantizar un almacenamiento y acceso adecuados a los datos.
-- Utilización de Docker y YAML para optimizar el despliegue de aplicaciones en entornos de producción.
-- Colaboración estrecha con los equipos de desarrollo frontend para lograr una integración efectiva entre las capas de presentación y servidor.
-
+ 
+- 🔹 Desarrollo de servicios API REST con Python y Flask, incluyendo integración con Azure Cognitive Services.
+- 🔹 Automatización de generación de reportes bancarios y de nómina, integrando fuentes internas para asegurar precisión y trazabilidad.
+- 🔹 Integración de APIs de terceros y manejo de grandes volúmenes de datos en flujos de automatización.
+- 🔹 Procesamiento y análisis de datos con Pandas para reportes y automatización de flujos internos.
+- 🔹 Desarrollo de Azure Functions con triggers Timer y Queue para procesos programados y basados en eventos.
+- 🔹 Despliegue continuo en Azure DevOps y GitHub Actions, incluyendo gestión de variables de entorno y secretos.
+- 🔹 Contenerización con Docker y orquestación con Kubernetes para entornos de producción.
+- 🔹 Consolidación de repositorios en un monorepo, preservando el historial completo de Git.
+- 🔹 Desarrollo de aplicaciones de escritorio en Python para web scraping y automatización de procesos (RPA).
+- 🔹 Administración de SQL Server para almacenamiento y acceso a datos.
+- 🔹 Colaboración estrecha con equipos frontend (JavaScript) para una integración efectiva entre presentación y servidor.
 ## Habilidades
-
+ 
 ### Lenguajes de Programación
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Frameworks y Tecnologías
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+ 
+### Frameworks y Datos
 ![Flask](https://img.shields.io/static/v1?style=for-the-badge&message=Flask&color=000000&logo=Flask&logoColor=FFFFFF&label=)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![YAML](https://img.shields.io/badge/YAML-000000?style=for-the-badge&logo=YAML&logoColor=white)
-
-### Despliegue y Nube
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+ 
+### Cloud y Azure
 ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)
-
+![Azure Functions](https://img.shields.io/badge/Azure%20Functions-0062AD?style=for-the-badge&logo=azure-functions&logoColor=white)
+![Azure Synapse Analytics](https://img.shields.io/badge/Azure%20Synapse-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure Cognitive Services](https://img.shields.io/badge/Azure%20Cognitive%20Services-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
+ 
+### DevOps y Contenedores
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-000000?style=for-the-badge&logo=YAML&logoColor=white)
+ 
 ### Bases de Datos
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-
-### Colaboración
+ 
+### Colaboración y Herramientas
 ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Service Now](https://img.shields.io/badge/Service%20Now-0077CC?style=for-the-badge&logo=ServiceNow&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
-
-### Otros
 ![Active Directory](https://img.shields.io/badge/Active%20Directory-004880?style=for-the-badge&logo=Active%20Directory&logoColor=white)
-
+ 
 ## Contacto
-
-¡Estoy abierto a oportunidades emocionantes y nuevas colaboraciones! Puedes contactarme a través de [correo electrónico](moralezjohn11@gmail.com) o [LinkedIn](https://www.linkedin.com/in/jhonedinsonmorales/).
-
-¡Gracias por visitar mi perfil!
-
+ 
+¡Estoy abierto a oportunidades y nuevas colaboraciones! Puedes contactarme por [correo electrónico](mailto:moralezjohn11@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/jhonedinsonmorales/).
+ 
+¡Gracias por visitar mi perfil! 🚀
+ 
 <!--
 **JohnEdinson19/JohnEdinson19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
