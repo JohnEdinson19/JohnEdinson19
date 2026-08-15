@@ -8,7 +8,7 @@ Soy desarrollador backend especializado en Python, con experiencia sólida en la
  
 - 🔹 Desarrollo de servicios API REST con Python y Flask, incluyendo integración con Azure Cognitive Services.
 - 🔹 Automatización de generación de reportes bancarios y de nómina, integrando fuentes internas para asegurar precisión y trazabilidad.
-- 🔹 Integración de APIs de terceros y manejo de grandes volúmenes de datos en flujos de automatización.
+- 🔹 Integración y consumo de APIs (propias y de terceros) y manejo de grandes volúmenes de datos en flujos de automatización.
 - 🔹 Procesamiento y análisis de datos con Pandas para reportes y automatización de flujos internos.
 - 🔹 Desarrollo de Azure Functions con triggers Timer y Queue para procesos programados y basados en eventos.
 - 🔹 Despliegue continuo en Azure DevOps y GitHub Actions, incluyendo gestión de variables de entorno y secretos.
