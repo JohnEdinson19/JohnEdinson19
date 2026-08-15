@@ -6,17 +6,17 @@ Soy desarrollador backend especializado en Python, con experiencia sólida en la
  
 ## Experiencia
  
-- 🔹 Desarrollo de servicios API REST con Python y Flask, incluyendo integración con Azure Cognitive Services.
-- 🔹 Automatización de generación de reportes bancarios y de nómina, integrando fuentes internas para asegurar precisión y trazabilidad.
-- 🔹 Integración y consumo de APIs (propias y de terceros) y manejo de grandes volúmenes de datos en flujos de automatización.
-- 🔹 Procesamiento y análisis de datos con Pandas para reportes y automatización de flujos internos.
-- 🔹 Desarrollo de Azure Functions con triggers Timer y Queue para procesos programados y basados en eventos.
-- 🔹 Despliegue continuo en Azure DevOps y GitHub Actions, incluyendo gestión de variables de entorno y secretos.
-- 🔹 Contenerización con Docker y orquestación con Kubernetes para entornos de producción.
-- 🔹 Consolidación de repositorios en un monorepo, preservando el historial completo de Git.
-- 🔹 Desarrollo de aplicaciones de escritorio en Python para web scraping y automatización de procesos (RPA).
-- 🔹 Administración de SQL Server para almacenamiento y acceso a datos.
-- 🔹 Colaboración estrecha con equipos frontend (JavaScript) para una integración efectiva entre presentación y servidor.
+- Desarrollo de servicios API REST con Python y Flask, incluyendo integración con Azure Cognitive Services.
+- Automatización de generación de reportes bancarios y de nómina, integrando fuentes internas para asegurar precisión y trazabilidad.
+- Integración y consumo de APIs (propias y de terceros) y manejo de grandes volúmenes de datos en flujos de automatización.
+- Procesamiento y análisis de datos con Pandas para reportes y automatización de flujos internos.
+- Desarrollo de Azure Functions con triggers Timer y Queue para procesos programados y basados en eventos.
+- Despliegue continuo en Azure DevOps y GitHub Actions, incluyendo gestión de variables de entorno y secretos.
+- Contenerización con Docker y orquestación con Kubernetes para entornos de producción.
+- Consolidación de repositorios en un monorepo, preservando el historial completo de Git.
+- Desarrollo de aplicaciones de escritorio en Python para web scraping y automatización de procesos (RPA).
+- Administración de SQL Server para almacenamiento y acceso a datos.
+- Colaboración estrecha con equipos frontend (JavaScript) para una integración efectiva entre presentación y servidor.
 ## Habilidades
  
 ### Lenguajes de Programación
