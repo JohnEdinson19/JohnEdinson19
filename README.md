@@ -6,16 +6,17 @@ Soy desarrollador backend especializado en Python, con experiencia sólida en la
  
 ## Experiencia
  
-- 🔹 Desarrollo de servicios API REST con Python y Flask, incluyendo integración con Azure Cognitive Services.
-- 🔹 Automatización de generación de reportes bancarios y de nómina, integrando fuentes internas para asegurar precisión y trazabilidad.
-- 🔹 Integración y consumo de APIs (propias y de terceros) y manejo de grandes volúmenes de datos en flujos de automatización.
-- 🔹 Procesamiento y análisis de datos con Pandas para reportes y automatización de flujos internos.
-- 🔹 Desarrollo de Azure Functions con triggers Timer y Queue para procesos programados y basados en eventos.
-- 🔹 Despliegue continuo en Azure DevOps y GitHub Actions, incluyendo gestión de variables de entorno y secretos.
-- 🔹 Contenerización con Docker y orquestación con Kubernetes para entornos de producción.
-- 🔹 Consolidación de repositorios en un monorepo, preservando el historial completo de Git.
-- 🔹 Desarrollo de aplicaciones de escritorio en Python para web scraping y automatización de procesos (RPA).
-- 🔹 Desarrollo frontend en JavaScript, complementando los servicios backend con una integración efectiva entre presentación y servidor.
+- Desarrollo de Azure Functions con triggers de tipo Timer y Queue para automatizar procesos programados y basados en eventos.
+- Diseño y desarrollo de servicios API REST con Python y Flask, incluyendo endpoints de integración con Azure Cognitive Services para procesamiento inteligente de información.
+- Automatización de generación de reportes bancarios y de nómina, integrando fuentes internas para asegurar precisión y trazabilidad.
+- Integración y consumo de APIs (propias y de terceros) y manejo de grandes volúmenes de datos como parte de flujos de automatización de reportes.
+- Procesamiento, limpieza y análisis de datos con Pandas para generar reportes y automatizar flujos internos de información.
+- Consultas e integración con Azure Synapse Analytics como fuente de datos para servicios backend.
+- Automatización de pipelines de integración y despliegue continuo (CI/CD) en Azure DevOps y GitHub Actions, incluyendo gestión de variables de entorno y secretos.
+- Contenerización de aplicaciones con Docker y orquestación con Kubernetes, publicando imágenes en un registro Artifactory (JFrog).
+- Desarrollo de aplicaciones de escritorio en Python para web scraping y automatización de procesos (RPA), reduciendo tareas manuales repetitivas.
+- Diagnóstico y corrección de errores en producción, garantizando la calidad y estabilidad del sistema.
+- Desarrollo frontend en JavaScript, complementando los servicios backend con una integración efectiva entre presentación y servidor.
 ## Educación
  
 - 🎓 Ingeniería de Software — En curso
